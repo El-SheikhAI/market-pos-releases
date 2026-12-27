@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0B1B4D">
+<title>كاشير ماركت — نزّل التطبيق</title>
+<meta name="description" content="كاشير ومخزن للسوبر ماركت على الموبايل — شغال من غير نت، البيانات على جهازك. نزّل نسخة الأندرويد (APK) أو افتح النسخة الأونلاين.">
+<link rel="icon" href="icon-512.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  @font-face{font-family:"Thmanyah Sans";font-weight:400;font-display:swap;src:url("app/fonts/ThmanyahSans-Regular.woff2") format("woff2")}
+  @font-face{font-family:"Thmanyah Sans";font-weight:700;font-display:swap;src:url("app/fonts/ThmanyahSans-Bold.woff2") format("woff2")}
+  @font-face{font-family:"Thmanyah Serif Display";font-weight:700;font-display:swap;src:url("app/fonts/ThmanyahSerifDisplay-Bold.woff2") format("woff2")}
+  :root{
+    --navy:#0B1B4D; --blue:#0A84FF; --royal:#1D4ED8; --sky:#5AC8FA; --mist:#EAF3FF;
+    --ink:#06112E; --ink-2:#41528A; --line:#DBE4F5; --bg:#F4F6FA;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:"Thmanyah Sans","Segoe UI",Tahoma,Arial,sans-serif;
+    background:var(--bg); color:var(--ink); line-height:1.6;
+    padding:calc(22px + env(safe-area-inset-top)) 16px calc(28px + env(safe-area-inset-bottom));
+  }
+  .wrap{max-width:560px;margin:0 auto}
+  .brand{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+  .brand img{width:44px;height:44px;border-radius:12px;box-shadow:0 6px 18px rgba(11,27,77,.18)}
+  .brand b{font-size:19px;letter-spacing:.01em}
+  .brand span{color:var(--ink-2);font-size:13px}
+  .hero{
+    background:linear-gradient(160deg,var(--navy),#12275f 55%,#1D3E8F);
+    color:#fff;border-radius:24px;padding:24px 20px 22px;text-align:center;
+    box-shadow:0 18px 40px rgba(11,27,77,.28);position:relative;overflow:hidden;
+  }
+  .hero::after{content:"";position:absolute;inset:auto -30% -60% -30%;height:180px;background:radial-gradient(closest-side,rgba(90,200,250,.28),transparent);}
+  .hero img{width:96px;height:96px;border-radius:24px;box-shadow:0 14px 30px rgba(0,0,0,.28)}
+  .hero h1{font-family:"Thmanyah Serif Display",serif;font-size:30px;margin:14px 0 4px}
+  .hero p{margin:0;color:#CFE0FF;font-size:14.5px}
+  .cta{display:block;margin:18px 0 0;background:var(--blue);color:#fff;text-decoration:none;border-radius:16px;padding:16px;font-size:17px;font-weight:700;box-shadow:0 10px 24px rgba(10,132,255,.4)}
+  .cta:active{transform:translateY(1px)}
+  .cta small{display:block;font-weight:400;font-size:12px;color:#DCEBFF;margin-top:2px}
+  .ghost{display:block;margin:10px 0 0;background:rgba(255,255,255,.12);color:#fff;text-decoration:none;border-radius:14px;padding:13px;font-size:15px;font-weight:600}
+  .ghost:active{background:rgba(255,255,255,.2)}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}
+  .chip{background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12.5px;color:var(--ink-2)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:18px;padding:16px 16px 6px;margin-top:16px}
+  .card h2{font-size:16.5px;margin:0 0 8px;color:var(--navy)}
+  ol{margin:0;padding:0 18px 0 0}
+  ol li{margin:10px 0;font-size:14.5px}
+  ol li b{color:var(--navy)}
+  .note{color:var(--ink-2);font-size:13.5px;padding-bottom:12px}
+  .feat{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+  .feat div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 12px;font-size:13.5px}
+  .feat b{display:block;color:var(--navy);margin-bottom:2px}
+  footer{text-align:center;color:var(--ink-2);font-size:12.5px;margin-top:22px}
+  footer a{color:var(--royal);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="brand">
+    <img src="icon-512.png" alt="كاشير ماركت">
+    <div><b>كاشير ماركت</b><br><span>من كاشريو</span></div>
+  </div>
+
+  <div class="hero">
+    <img src="icon-512.png" alt="">
+    <h1>كاشير ماركت</h1>
+    <p>كاشير ومخزن للسوبر ماركت على الموبايل</p>
+    <a class="cta" href="https://github.com/El-SheikhAI/market-pos-releases/releases/latest/download/Kashrio-Market.apk">
+      نزّل تطبيق الأندرويد (APK)
+      <small>أحدث نسخة · بيتحدّث لوحده بعد كده</small>
+    </a>
+    <a class="ghost" href="./app/">افتح النسخة الأونلاين</a>
+    <div class="chips">
+      <span class="chip">شغال من غير نت</span>
+      <span class="chip">البيانات على جهازك</span>
+      <span class="chip">عربي بالكامل</span>
+      <span class="chip">مسح باركود بالكاميرا</span>
+    </div>
+  </div>
+
+  <div class="feat">
+    <div><b>الكاشير</b>مسح متواصل · سلة · دفع وباقي</div>
+    <div><b>المخزن</b>أصناف · أسعار · قرب يخلص</div>
+    <div><b>الوزن والكرتونة</b>كيلو · كراتين · تحويل فوري</div>
+    <div><b>المرتجع</b>بباركود الفاتورة</div>
+    <div><b>التقارير</b>تقرير شهري وحفظ PDF</div>
+    <div><b>الطابعة</b>إيصالات بلوتوث</div>
+  </div>
+
+  <div class="card">
+    <h2>تثبيت التطبيق</h2>
+    <ol>
+      <li>نزّل ملف الـAPK من الزرار اللي فوق.</li>
+      <li>لو الموبايل قالك <b>«السماح بتثبيت تطبيقات من مصادر خارجية»</b> — وافق لمرة واحدة.</li>
+      <li>افتح البرنامج وابدأ: فيه ١٥ صنف تجربة عشان تشوف كل حاجة على طول.</li>
+    </ol>
+    <div class="note">بعد كده أي نسخة جديدة بتنزل، البرنامج بيقولك لوحده وتنزّلها وتثبّتها من جواه في دقيقة.</div>
+  </div>
+
+  <footer>
+    كاشريو · <a href="https://kashrio.com">kashrio.com</a><br>
+    الكود المصدري في ريبو خاص · ملفات الإصدارات هنا عامة
+  </footer>
+</div>
+</body>
+</html>
